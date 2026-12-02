@@ -17,6 +17,9 @@ jobs:
       - name: Listar arquivos
         run: ls -la
 
+      - name: Mostrar data
+        run: date
+
   validation:
     name: ✅ Validação
     runs-on: ubuntu-latest
